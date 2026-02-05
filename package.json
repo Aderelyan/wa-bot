@@ -1,0 +1,16 @@
+{
+  "name": "wa-chatbot-one-target",
+  "version": "1.0.0",
+  "description": "WhatsApp chatbot for exactly one target person (Baileys)",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.0.0-rc.9",
+    "dotenv": "^16.4.5",
+    "pino": "^9.0.0",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
